@@ -1,19 +1,19 @@
 # rosbot_sim
 
-The simulated Husarion ROSbot for ENPM605 (Lecture 11 and the later lectures that drive a robot). It is ENPM702's `rosbot_sim`
+The simulated Husarion ROSbot for ENPM605 (Lecture 12 and the later lectures that drive a robot). It is ENPM702's `rosbot_sim`
 folder, copied on 2026-12-23, without ENPM702's own package `gp2_bringup`.
 
 | Folder | What it is | Source |
 |---|---|---|
 | `rosbot_ros/` | Packages `rosbot_description`, `rosbot_controller`, `rosbot_gazebo`, `rosbot_localization`, `rosbot_utils` | https://github.com/husarion/rosbot_ros (version 0.18.8), through ENPM702's copy (`enpm702-fall-2026-ros/rosbot_sim`), which came from the instructor's `enpm605-spring-2026-ros` copy |
-| `husarion_gz_worlds/` | The launch file that starts Gazebo (`gz_sim.launch.py`), Husarion's worlds and models. Lecture 11's launch file needs only the launch file | https://github.com/husarion/panther_ros (`husarion_gz_worlds`), same copies |
+| `husarion_gz_worlds/` | The launch file that starts Gazebo (`gz_sim.launch.py`), Husarion's worlds and models. Lecture 12's launch file needs only the launch file | https://github.com/husarion/panther_ros (`husarion_gz_worlds`), same copies |
 | `husarion_components_description/` | Descriptions of the sensors on the robot | https://github.com/husarion/husarion_components_description, same copies |
 
 All of it is third-party code under the Apache License 2.0. Each package keeps its `LICENSE`, and
 `husarion_components_description` keeps its `NOTICE.md`. Do not change these files, except as the tables below list.
 
-`gp2_bringup` (ENPM702's launch file, worlds and logical camera) is not here. Lecture 11 starts the ROSbot with its own
-launch file, `lecture11/competition_motion/launch/arena_launch.py`, which includes `rosbot_gazebo/launch/simulation.yaml`.
+`gp2_bringup` (ENPM702's launch file, worlds and logical camera) is not here. Lecture 12 starts the ROSbot with its own
+launch file, `lecture12/competition_motion/launch/arena_launch.py`, which includes `rosbot_gazebo/launch/simulation.yaml`.
 
 ## What the robot looks like to a ROS 2 node
 
