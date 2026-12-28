@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<!-- Lecture 12: Nav2's sandbox world, the hexagon of walls with nine pillars
+<!-- Lecture 13: Nav2's sandbox world, the hexagon of walls with nine pillars
      (turtlebot3_world, from nav2_minimal_tb3_sim). The plugins are those of
      nav2_minimal_tb3_sim's tb3_sandbox world, with the scene broadcaster on,
      so that the Gazebo window can connect. -->

@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<!-- Lecture 11: a flat arena with one task site, a 0.4 m box at (3, 1).
+<!-- Lecture 12: a flat arena with one task site, a 0.4 m box at (3, 1).
      The plugins are the ones the ROSbot's sensors and controllers need. -->
 <sdf version="1.6">
   <world name="arena">

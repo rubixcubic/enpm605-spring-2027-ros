@@ -1,4 +1,4 @@
-# The status of one robot (Lecture 6, rules 1 and 3)
+# The status of one robot (Lecture 7, rules 1 and 3)
 uint8 ACTIVE=0          # 10% or more
 uint8 NEEDS_RECHARGE=1  # Below 10%: the robot does no tasks
 
