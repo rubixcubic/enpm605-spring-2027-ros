@@ -1,0 +1,9 @@
+# Goal: a point of the world, in meters
+float64 x
+float64 y
+---
+# Result: the number of the pose that reached it
+uint32 pose_number
+---
+# Feedback: meters left
+float64 distance_remaining_m
